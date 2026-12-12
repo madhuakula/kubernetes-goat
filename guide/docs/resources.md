@@ -27,3 +27,7 @@ It's curated, maintained, and updated by [Madhu Akula](https://madhuakula.com) f
 - [Cloud Security Podcast](https://cloudsecuritypodcast.tv/kubernetes-security/)
 - [Cloud Security Podcast from Google](https://cloud.withgoogle.com/cloudsecurity/podcast/)
 - [The New Stack Makers](https://thenewstack.io/podcasts/)
+
+## 🔐 Practical Kubernetes Security Guides
+
+- [Kubernetes Pentesting: RBAC, Secrets, PrivEsc and Kubectl](https://en.hackita.it/articoli/kubernetes-privilege-escalation/) — A hands-on assessment workflow covering API discovery, ServiceAccount tokens, RBAC enumeration, exposed Secrets, workload permissions, Kubelet access, `nodes/proxy`, and privilege-escalation paths, with detection and hardening considerations. It provides useful background for the Kubernetes Goat scenarios on sensitive keys, RBAC, and container escape.
